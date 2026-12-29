@@ -1,4 +1,4 @@
-# POLAR 1.9.1
+# POLAR
 
 | Key | Action |
 |---|---|
